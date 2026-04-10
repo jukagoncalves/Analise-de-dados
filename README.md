@@ -1,8 +1,8 @@
 # 📊 Análise de Dados
 
-Este repositório reúne projetos de análise de dados aplicados a diferentes domínios, com foco em métodos estatísticos, visualização e interpretação de resultados.
+Este repositório reúne projetos de análise de dados aplicados a diferentes contextos, com foco em métodos estatísticos, exploração de dados e geração de insights.
 
-Os projetos incluem desde análises exploratórias até aplicações em segurança de software, utilizando ferramentas modernas de ciência de dados.
+Os projetos aqui desenvolvidos envolvem desde análises exploratórias até aplicações mais avançadas, como estudos em segurança de software.
 
 ---
 
@@ -11,34 +11,27 @@ Os projetos incluem desde análises exploratórias até aplicações em seguran�
 
 analise-de-dados/
 │
-├── finsim-vulnerability-analysis/
+├── finsim-vulnerability-analysis/ # Projeto de análise de vulnerabilidades
 │ ├── src/ # Scripts em Python
 │ ├── data/ # Base de dados (CSV)
 │ ├── docs/ # Artigo científico (PDF)
-│ └── README.md # Descrição do projeto
+│ └── README.md # Documentação do projeto
 │
 └── README.md # Este arquivo
 
 
 ---
 
-## 🚀 Projetos
+## 🚀 Projetos Disponíveis
 
 ### 🔐 FinSim Vulnerability Analysis
 
-Análise estatística de vulnerabilidades identificadas em um sistema financeiro (FinSim), com foco em:
+Projeto de análise estatística de vulnerabilidades de software identificadas no sistema FinSim.
 
-- Distribuição de vulnerabilidades por tipo e severidade  
-- Frequência de ocorrências  
+📌 Principais abordagens:
+- Relação entre tipo de vulnerabilidade e severidade  
+- Análise de ocorrências por categoria  
 - Correlação entre severidade e probabilidade  
-
-📌 Técnicas utilizadas:
-
-- Teste Qui-quadrado (χ²)  
-- V de Cramer  
-- Estatística descritiva  
-- Correlação de Pearson e Spearman  
-- Regressão Linear  
 
 ---
 
@@ -54,89 +47,23 @@ Análise estatística de vulnerabilidades identificadas em um sistema financeiro
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Objetivo do Repositório
 
-Explorar dados reais para extrair insights relevantes, aplicando conceitos estatísticos e técnicas de análise de dados em problemas práticos.
+Centralizar projetos de análise de dados desenvolvidos ao longo da formação acadêmica, permitindo:
+
+- Aplicação prática de conceitos estatísticos  
+- Organização de estudos e experimentos  
+- Construção de portfólio técnico  
 
 ---
 
 ## 📌 Autor
 
-Juka Francis Pereira Gonçalves  
+**Juka Francis Pereira Gonçalves**  
 Estudante de Engenharia de Software  
 
 ---
 
-# 📄 Projeto: FinSim Vulnerability Analysis
+## 💡 Observação
 
-## 🔐 Descrição
-
-Este projeto realiza uma análise estatística de vulnerabilidades de software identificadas no sistema FinSim, com base em dados gerados por uma varredura de segurança automatizada.
-
----
-
-## 📊 Objetivo
-
-Investigar padrões e relações entre:
-
-- Tipo de vulnerabilidade  
-- Severidade  
-- Número de ocorrências  
-- Probabilidade de exploração  
-
----
-
-## 📁 Estrutura do Projeto
-
-
-finsim-vulnerability-analysis/
-│
-├── src/ # Scripts de análise em Python
-├── data/ # Base de dados (CSV)
-├── docs/ # Artigo científico (PDF)
-└── README.md
-
-
----
-
-## 📈 Análises Realizadas
-
-### 🔹 Quali × Quali
-- Tipo de vulnerabilidade × Severidade  
-- Teste Qui-quadrado (χ²)  
-- V de Cramer  
-
-### 🔹 Quanti × Quali
-- Tipo de vulnerabilidade × Ocorrências  
-- Estatísticas descritivas  
-- Gráficos (barras e boxplots)  
-
-### 🔹 Quant × Quant
-- Score de Severidade × Score de Probabilidade  
-- Correlação de Pearson e Spearman  
-- Regressão Linear Simples  
-
----
-
-## ▶️ Como Executar
-
-1. Instale as dependências:
-
-```bash
-pip install pandas numpy matplotlib seaborn scipy scikit-learn
-Execute os scripts:
-python analise1.py
-python analise2.py
-python analise3.py
-📄 Artigo
-
-O artigo completo está disponível em:
-
-docs/Artigo_Estatistica.pdf
-📌 Observação
-
-Os dados utilizados neste projeto foram gerados a partir de uma análise estática de segurança (SAST) no sistema FinSim, com identificação automatizada de vulnerabilidades.
-
-💡 Contribuições
-
-Sinta-se à vontade para contribuir com melhorias, sugestões ou novos projetos de análise de dados neste repositório.
+Novos projetos de análise de dados serão adicionados futuramente, seguindo a mesma estrutura organizacional.
