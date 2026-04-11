@@ -8,7 +8,7 @@ Os projetos aqui desenvolvidos envolvem desde análises exploratórias até apli
 
 ## 📁 Estrutura do Repositório
 
-
+```bash
 analise-de-dados/
 │
 ├── finsim-vulnerability-analysis/ # Projeto de análise de vulnerabilidades
@@ -18,7 +18,7 @@ analise-de-dados/
 │ └── README.md # Documentação do projeto
 │
 └── README.md # Este arquivo
-
+```
 
 ---
 
